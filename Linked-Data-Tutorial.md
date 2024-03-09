@@ -18,3 +18,21 @@ Links to other URIs makes data interconnected and enables the user to access set
 
 ## Benefits of Linked Data
 ***
+Linked Data introduces a variety of enhancements to Web including:
+
+* **Scalability:** Linked Data is a design that ensures a graceful scalability as more datasets are introduced to Web. The decentralized nature of Linked Data provides an easy interface for the integration of new data into the existing data space without requiring significant changes to existing systems.
+
+* **Interconnectedness:** Linked Data provides linking between various datasets and creates a wide network of interlinked data. This brings an easier access between related data that belongs to different resources and formats.
+
+* **Transparency:** Linked Data is most of the time intertwined with Open Data by creating Linked Open Data (LOD) which supports both interlinked data across Web and free & open usability of resources amongst different users and hosts. This transparency leads to collaboration and innovation by allowing researchers and developers to build upon existing datasets. 
+
+* **Flexibility:** Linked Data supports representation of different formats of data which allows for the integration of data from various fields.
+
+* **Semantic Enrichment:** Linked Data incorporates semantic technologies such as RDF (Resource Description Framework) and OWL (Web Ontology Language), which enable the representation of rich semantic metadata alongside the data itself.
+
+## Where To Find More?
+***
+* https://www.w3.org/wiki/LinkedData
+* https://en.wikipedia.org/wiki/Linked_data
+* https://www.sciencedirect.com/topics/computer-science/linked-data
+* https://www.landportal.org/developers/what-is-linked-open-data
