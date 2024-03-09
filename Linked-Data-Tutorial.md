@@ -30,7 +30,7 @@ Linked Data introduces a variety of enhancements to Web including:
 
 * **Semantic Enrichment:** Linked Data incorporates semantic technologies such as **RDF (Resource Description Framework)** and **OWL (Web Ontology Language)**, which enable the representation of rich semantic metadata alongside the data itself.
 
-## Example Datasets That Use Linked Open Data
+## Example Datasets
 * **DBpedia:** a dataset containing **extracted data from Wikipedia**; it contains about **3.4 million concepts** described by 1 billion , including abstracts in **11 different languages**
 
 * **GeoNames:** provides RDF descriptions of **more than 7,500,000 geographical features** worldwide
