@@ -32,8 +32,11 @@ Linked Data introduces a variety of enhancements to Web including:
 
 ## Example Datasets That Use Linked Open Data
 * **DBpedia:** a dataset containing **extracted data from Wikipedia**; it contains about **3.4 million concepts** described by 1 billion , including abstracts in **11 different languages**
+
 * **GeoNames:** provides RDF descriptions of **more than 7,500,000 geographical features** worldwide
+
 * **Wikidata:** a collaboratively-created linked dataset that acts as central storage for the structured data of its sibling projects
+
 * **Global Research Identifier Database (GRID):** an international database of 89,506 institutions engaged in academic research, **with 14,401 relationships**. GRID models two types of relationships: a parent-child relationship that defines a subordinate association, and a related relationship that describes other associations
 
 ## Where To Find More?
