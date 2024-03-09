@@ -5,7 +5,7 @@
 ***
 
 * Use URIs as names for things
-The Uniform Resource Identifier **(URI)** is a single global identification system used for giving unique names to anything – from digital content available on the Web to real-world objects and abstract concepts. 
+**The Uniform Resource Identifier (URI)** is a single global identification system used for giving unique names to anything – from digital content available on the Web to real-world objects and abstract concepts. 
 
 * Use **HTTP URIs** so that people can look up those names
 As the HTTP protocol provides a simple mechanism for retrieving resources, when things can be identified by URIs in conjunction with this protocol, they become easier to find.
