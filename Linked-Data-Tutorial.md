@@ -4,16 +4,16 @@
 ## Four Design Principles
 ***
 
-* Use URIs as names for things
+### Use URIs as names for things
 **The Uniform Resource Identifier (URI)** is a single global identification system used for giving unique names to anything – from digital content available on the Web to real-world objects and abstract concepts. 
 
-* Use **HTTP URIs** so that people can look up those names
+### Use HTTP URIs so that people can look up those names
 As the HTTP protocol provides a simple mechanism for retrieving resources, when things can be identified by URIs in conjunction with this protocol, they become easier to find.
 
-* When someone looks up a URI, provide useful information
+### When someone looks up a URI, provide useful information
 To be able to use URIs efficiently, we should use **RDF** or **SPARQL** for querying. RDF is a **graph-based data representation format** while SPARQL is the **query language** for manipulating or fetching data registered in RDF format.
 
-* Include links to other URIs so that they can discover more things
+### Include links to other URIs so that they can discover more things
 Links to other URIs makes data interconnected and enables the user to access sets of related data by **maximizing the reuse and interlinking** among existing data.
 
 ## Benefits of Linked Data
@@ -24,11 +24,11 @@ Linked Data introduces a variety of enhancements to Web including:
 
 * **Interconnectedness:** Linked Data provides linking between various datasets and creates a wide network of interlinked data. This brings an easier access between related data that belongs to different resources and formats.
 
-* **Transparency:** Linked Data is most of the time intertwined with Open Data by creating Linked Open Data (LOD) which supports both interlinked data across Web and free & open usability of resources amongst different users and hosts. This transparency leads to collaboration and innovation by allowing researchers and developers to build upon existing datasets. 
+* **Transparency:** Linked Data is most of the time intertwined with Open Data by creating **Linked Open Data (LOD)** which supports both interlinked data across Web and free & open usability of resources amongst different users and hosts. This transparency leads to collaboration and innovation by allowing researchers and developers to build upon existing datasets. 
 
 * **Flexibility:** Linked Data supports representation of different formats of data which allows for the integration of data from various fields.
 
-* **Semantic Enrichment:** Linked Data incorporates semantic technologies such as RDF (Resource Description Framework) and OWL (Web Ontology Language), which enable the representation of rich semantic metadata alongside the data itself.
+* **Semantic Enrichment:** Linked Data incorporates semantic technologies such as **RDF (Resource Description Framework)** and **OWL (Web Ontology Language)**, which enable the representation of rich semantic metadata alongside the data itself.
 
 ## Where To Find More?
 ***
