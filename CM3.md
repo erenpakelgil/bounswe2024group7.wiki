@@ -1,0 +1,357 @@
+# Introduction
+This is the third milestone report of the Group 7 of bounswe2024. This group of CMPE352 Introduction to Software Engineering Course intends to build a software called Artifact which semantically browses for any painting existing in exhibitions or museums as well as enabling users to create their own paintings and interact with each other with their art talent. The contributed members of this project are: 
+- [Abdulsamet Alan](https://github.com/bounswe/bounswe2024group7/wiki/Abdulsamet-Alan)
+- [Deniz Bilge Akkoç](https://github.com/bounswe/bounswe2024group7/wiki/Deniz-Bilge-Akkoc)
+- [Mert Cengiz](https://github.com/bounswe/bounswe2024group7/wiki/Mert-Cengiz)
+- [Asım Dağ](https://github.com/bounswe/bounswe2024group7/wiki/Asım-Dağ)
+- [Oğuz Hekim](https://github.com/bounswe/bounswe2024group7/wiki/Oguz-Hekim)
+- [Eren Pakelgil](https://github.com/bounswe/bounswe2024group7/wiki/Eren-Pakelgil)
+- [Mustafa Ocak](https://github.com/bounswe/bounswe2024group7/wiki/Mustafa-Ocak)
+- [Hanaa Zaqout](https://github.com/bounswe/bounswe2024group7/wiki/Hanaa-Zaqout)
+- [Dağlar Eren Tekşen](https://github.com/bounswe/bounswe2024group7/wiki/Daglar1500)
+
+
+# 1. Executive Summary
+## 1.1) Summary of Project and Current Status
+Artifact is a social media platform that will make finding the paintings and sharing art works with others easier. It’s main domain is paintings and the project not only uses Wikidata as main data source but also gives users a platform to share their paintings with each other. So main objective is connecting everyone with every painting.
+
+Currently, one is able to register with a username, e-mail, and a password (These e-mails are not neccessarily be valid, and password is not checked for strength right now). Similarly, a user that has already registered is able to log in with his/her username and password. Regardless of being registered or not, one can make searches related to the title, creator, genre, and art movement fields. The results are related to what is written in the search bar. A registered user can create a post with the search results. It is not possible to upload an image and create a post with that image, or create a post without image. One can like or comment on a post, but cannot open any bookmark collection. Users have a profile page, but there is no administrator page that can perform the features of an administrator. The performance of a system is not optimized as described in [requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements). 
+
+## 1.2) Basic Functionality of the Application
+
+
+## 1.3) The Status of Implementation
+### 1.3.1 Github Code Repository
+Our Github code repository could be achieved via this [link](https://github.com/bounswe/bounswe2024group7)
+### 1.3.2 Release
+We have completed the deliverables for the Customer Milestone 3. The release tag for the application is can be seen from the link: [Group7-Practice-App-Release-v0.2](https://github.com/bounswe/bounswe2024group7/releases/tag/v0.3)
+### 1.3.3 Deployment
+We have deployed the backend and frontend applications to Google Cloud Platform service `Cloud Run`. The required commands can be seen in the `readme.md` files in frontend and backend folders. Cloud Build simply builds the images using the `Dockerfile` included in the folders. 
+
+**The deployment URLs are:**\
+Artifact Backend Application - https://artifactbackend-yslcfqdwna-oa.a.run.app/ \
+Artifact Frontend Application - https://frontend-yslcfqdwna-oa.a.run.app/
+
+We used Google Cloud CLI to deploy our applications to Cloud Run. We couldn't create a CI/CD pipeline for the autonomous build, test and the deployment of the application because of the insufficient permissions.
+
+### 1.3.4 APK for Mobile Application
+The link of the APK file for mobile application could be achieved via this link:
+
+### 1.3.5 The Documented API
+OpenAPI 3 documentation is accessible [here](https://github.com/bounswe/bounswe2024group7/blob/main/artifact_api_doc.yaml) as a yaml file. You can view the documentation in a nice UI by opening the file in this [website](https://editor.swagger.io).
+
+### 1.3.6 The Final SRS
+### 1.3.7 The Final Design Diagrams
+* Class Diagrams: [Class Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram) 
+* Use-Case Diagrams: [Use-Case Diagrams](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf) 
+* Sequence Diagrams: [Sequence Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/Sequence-Diagrams) 
+### 1.3.8 The Project Plan and Responsibility Assignment Matrix (RAM)
+* Project Plan is achievable via this [link](https://github.com/bounswe/bounswe2024group7/wiki/Project-Plan) 
+* RAM could be achieved via this [link](https://github.com/bounswe/bounswe2024group7/wiki/Responsivity-Assignment-Matrix-(RAM))
+### 1.3.9 The Meeting Notes
+| Meeting Number | Link | Description
+| :---: | :---: | :---: |
+| Meeting 13 | [Meeting Notes - 13](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-Notes-%2313)| The priorities are determined. Remaining work is distributed among the members. |
+
+## 1.4) Instructions for Building and Deploying the Application using Docker
+
+## 1.5) Information to Test The Application
+In addition to the users below, one is able to sign up and use the information when logging in the application also.
+### Information 1
+1. Username: 
+2. Password:
+### Information 2
+1. Username: 
+2. Password:
+### Information 3
+1. Username: 
+2. Password:
+
+
+## 1.6) Challenges as a Group and Lessons Learned
+The lack of time to add many features to our application was the only challenge for our group. After the Second Customer Milestone, we had to parse the search results on front-end and mobile parts, while adding the creating post feature with likes and comments and improving our semantic search feature with new end-points. Luckily, we were able to distribute our contributing members so that the remaining work reduced so fast. On the other hand, lack of knowledge about unit testing challenged as there were limited time to learn it.
+
+We have learned that unit testing during implementation phase and before sending every pull request is essential to control the functionality of the application and makes easier to track the progress. In future, we are going to make sure that every pull request is unit tested. Additionally, it is learned that obeying plans strictly is essential for continous development, and our intention is to obey what we have planned so far in upcoming projects.
+
+
+# 2. Contributions of Contributing Members
+## 2.1) Deniz Bilge Akkoç
+### Most Important Issues
+1. 
+2.
+3.
+### Most Important PRs
+1.
+2.
+3.
+### Wiki Documentation
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+### Descriptions of Unit Tests
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+### Challenges Faced During the Implementation and Corresponding Solutions
+
+## 2.2) Abdulsamet Alan
+### Most Important Issues
+
+1. [Create Post Functionality for Web Application](https://github.com/bounswe/bounswe2024group7/issues/115)
+2. [Add Like, Unlike and Comment on a Post Functionalities](https://github.com/bounswe/bounswe2024group7/issues/122)
+3. [Migrate Cloud SQL Database and Deploy the Application](https://github.com/bounswe/bounswe2024group7/issues/124)
+
+### Most Important PRs
+
+1. [Entire frontend application](https://github.com/bounswe/bounswe2024group7/pull/121)
+2. [Initialization of the Frontend](https://github.com/bounswe/bounswe2024group7/pull/44)
+
+### Wiki Documentation
+
+Personal Wiki Page is [here](https://github.com/bounswe/bounswe2024group7/wiki/Abdulsamet-Alan)
+
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+
+I have completed the frontend application by myself so didn't have a chance to work on the API integrations.
+
+### Descriptions of Unit Tests
+
+Didn't write any unit tests in order to make the deployments keep up with the demo.
+
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+
+I have deployed the Backend and Frontend to the Google Cloud Platform. Created the Cloud MySQL Database and connected it to our backend (Made updates on both backend and cloud). Improved backend response objects for almost every endpoint with Oğuz Hekim in order to make the integration with Frontend application easier. I have created a smooth and seamless data retrieval and query invalidation on the frontend. Any request sent to backend affects the frontend immediately. Login and Signup features are working without an error. The system notifications to the users are working in almost every backend request.
+
+I also implemented post data retrieval, post creation and improved the context management of our Mobile Application with Hanaa Zaqout. 
+
+### Challenges Faced During the Implementation and Corresponding Solutions
+
+I have faced a great challenge while trying to deploy the application to the cloud. Our backend and frontend were not ready to deploy to the cloud so I made sure that they are and also our database was behind from the current local database. I have connected to the cloud database via SSH-Tunnel and run the commands to migrate the database manually.
+
+Also, creating the context and query client was hard because it requires so much starter code to make everything work. I haven't sleep the night before the demo to be sure that everything works fine,
+
+## 2.3) Mert Cengiz
+### Most Important Issues
+1. [Improve Semantic Search Feature](https://github.com/bounswe/bounswe2024group7/issues/79)
+2. [Make API Calls From Mobile Application](https://github.com/bounswe/bounswe2024group7/issues/95)
+3. [Access Profile Page via Feed Page](https://github.com/bounswe/bounswe2024group7/issues/108)
+### Most Important PRs
+1. [Improve Semantic Search Feature](https://github.com/bounswe/bounswe2024group7/pull/89)
+2. [Mobile with API Call and Dockerized](https://github.com/bounswe/bounswe2024group7/pull/97)
+3. [Access Profile Page via Feed Page](https://github.com/bounswe/bounswe2024group7/pull/112)
+### Wiki Documentation
+Wiki documentation of Mert Cengiz is available [here](https://github.com/bounswe/bounswe2024group7/wiki/Mert-Cengiz)
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+Collaborating with Eren Pakelgil, we have integrated the third party Wikidata API, which is the basis of the whole search feature in Artifact. Any user makes a search via providing a text, and this API searches in Wikidata in context of image URL, creator, art movement, and genre with the help of SPARQL, using Python as an endpoint for that query language. The call transcript of this third-party API is the text that is provided to search, and the response is the search result cards that are related paintings of that text.
+### Descriptions of Unit Tests
+At first, the database connection is checked whether we are able to connect to our database from the backend, or not. If there is a connection, the test becomes successful; otherwise, it fails.
+```python
+def test_database_connection(self):
+        self.assertTrue(connection.connection is not None)
+```
+As the second test, all models are tried to set into dummy data. If any model in our database cannot create a database table with given data , this test directly fails. In real case, this type of data will occur, and we want to be sure that our tables are working.
+```python
+ def setUp(self):
+        self.image = Image.objects.create(url = "https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg")
+        self.profile = Profile.objects.create(username = "db_akkoc", bio = None, profile_picture = None, followers = None)
+        self.post = Post.objects.create(profile = self.profile, title = "The Starry Night", content = "What a wonderful image!", image = self.image) 
+        self.collection = Collection.objects.create(name = "Cubist Paintings", profile = self.profile, posts = self.post)
+        self.like = Like.objects.create(post = self.post, profile = self.profile)
+        self.comment = Comment.objects.create(post = self.post, profile = self.profile, content = "I love Cubism!")
+        self.label = Label.objects.create(name = "Cubist Oil", type = "system", material = "oil paint", genre = "Cubism", is_own_artwork = False)
+```
+Finally, we are testing whether the attributes are set correctly in database tables. It is done by checking every single attribute of each table one-by-one. If any data is not equal to what initially set already, the related test directly fails. Otherwise, the test becomes successful.
+```python
+def test_image(self):
+        image = Image.objects.get(url="https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg")
+        self.assertEqual(image.url, "https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg")
+    
+    def test_profile(self):
+        profile = Profile.objects.get(username="db_akkoc")
+        self.assertEqual(profile.bio, None)
+        
+    def test_post(self):
+        post = Post.objects.get(profile=Profile.objects.get(username="db_akkoc"))
+        self.assertEqual(post.title, "The Starry Night")
+        self.assertEqual(post.content, "What a wonderful image!")
+        self.assertEqual(post.image, Image.objects.get(url="https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg"))
+    
+    def test_collection(self):
+        collection = Collection.objects.get(name="Cubist Paintings")
+        self.assertEqual(collection.profile, Profile.objects.get(username="db_akkoc"))
+        self.assertEqual(collection.posts, Post.objects.get(profile=Profile.objects.get(username="db_akkoc")))
+
+    def test_like(self):
+        like = Like.objects.get(post=Post.objects.get(profile=Profile.objects.get(username="db_akkoc")))
+        self.assertEqual(like.profile, Profile.objects.get(username="db_akkoc"))
+
+    def test_comment(self):
+        comment = Comment.objects.get(post=Post.objects.get(profile=Profile.objects.get(username="db_akkoc")))
+        self.assertEqual(comment.profile, Profile.objects.get(username="db_akkoc"))
+        self.assertEqual(comment.content, "I love Cubism!")
+
+
+    def test_label(self):
+        label = Label.objects.get(name="Cubist Oil")
+        self.assertEqual(label.type, "system")
+        self.assertEqual(label.material, "oil paint")
+        self.assertEqual(label.genre, "Cubism")
+        self.assertEqual(label.is_own_artwork, False)
+```
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+The Dockerfile of the mobile application is introduced via setting the working directory in the container, copying the current directory contents into the container at `/usr/src/app`, installing any needed packages specified in `package.json`, exposing the port on 8081, and providing starting commands. Similarly, the mobile application is containerised, and hence integrated with the other parts of the project by adding building directory, volumes, ports, environment, and `.env` file into `docker-compose.yml` file. After these updates, the mobile application is able to request and receive information from database, and use real data instead of mock ones while enjoying the benefits of Dockerisation.
+### Challenges Faced During the Implementation and Corresponding Solutions
+While collaborating with Eren Pakelgil in improving semantic search feature, even though I have enabled to reach the results with their labels instead of their QID's with introducing the labeling service in SPARQL, handling properties starting with both lowercase and capital letters was a challenge for us. Eren has suggested to use REGEX in our semantic search part, at first it seems to be so slow, but then improved it by asynchronus functions and trying only the first letters with two cases.
+
+## 2.4) Asım Dağ
+### Most Important Issues
+1. 
+2.
+3.
+### Most Important PRs
+1.
+2.
+3.
+### Wiki Documentation
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+### Descriptions of Unit Tests
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+### Challenges Faced During the Implementation and Corresponding Solutions
+
+## 2.5) Oğuz Hekim
+### Most Important Issues
+1. [Creating post, like, comment, profile, image endpoints](https://github.com/bounswe/bounswe2024group7/issues/63)
+2. [Linking some of the models and created additional endpoints based on the request from frontend and mobile team](https://github.com/bounswe/bounswe2024group7/issues/113)
+3. [Unit testing profile, post and comment serializers](https://github.com/bounswe/bounswe2024group7/issues/125)
+### Most Important PRs
+1. [All the endpoints I created are in this PR](https://github.com/bounswe/bounswe2024group7/pull/103)
+2. [Unit tests for profile, post and comment serializers are in this PR](https://github.com/bounswe/bounswe2024group7/pull/126)
+3. [Restructring backend project for new endpoints](https://github.com/bounswe/bounswe2024group7/pull/94)
+### Wiki Documentation
+This is the [link](https://github.com/bounswe/bounswe2024group7/wiki/Oguz-Hekim) to my wikipage.
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+I implemented endpoints of these models :
+* Profile
+* Post
+* Comment
+* Like
+* Bookmark
+* Label
+* Image
+
+The functionality of these endpoints are not limited to get and post methods for the mentioned models. There are also endpoints such as following/unfollowing users liking/unliking posts etc. Based on the feedbacks from frontend and mobile team, I revised the endpoints and changed or detailed some response objects and models. The development process for these endpoints can be tracked at [issue#63](https://github.com/bounswe/bounswe2024group7/issues/63), [issue#113](https://github.com/bounswe/bounswe2024group7/issues/113) and [PR#103](https://github.com/bounswe/bounswe2024group7/pull/103). The endpoints can be comprehensively examined in the [API Documentation](https://github.com/bounswe/bounswe2024group7/blob/main/artifact_api_doc.yaml).
+### Descriptions of Unit Tests
+Because of time limitations, I could not finish all the unit tests for the endpoints I mentioned above. I wrote unit tests for the serializers of Profile, Post and Comment models. This can be tracked at [issue#125](https://github.com/bounswe/bounswe2024group7/issues/125) and [PR#126](https://github.com/bounswe/bounswe2024group7/pull/126). Here is a code snippet for testing comment serializer. First, we set up the test class by preparing test data.
+```python
+def setUp(self):  
+    # Create test data  
+    self.user = User.objects.create(username='testuser')  
+    self.profile = Profile.objects.get(username=self.user)  
+    self.image = Image.objects.create(url='example.com/image.jpg')  
+    self.post = Post.objects.create(title='Test Post', content='Test Content', profile=self.profile, image=self.image)  
+    self.comment = Comment.objects.create(post=self.post, profile=self.profile, content='Test Comment')  
+    self.serializer = CommentRetrieveSerializer(instance=self.comment)
+```
+Now that the data is ready we can write our tests. I check two things. First of all, comment serializer must contain the attributes that are expected from it.
+```python
+def test_contains_expected_attributes(self):  
+    data = self.serializer.data  
+    self.assertEqual(set(data.keys()), {'id', 'content', 'profile', 'created_at', 'updated_at', 'post'})
+```
+Then we can check if the values of the attributes of serializer are the same as Comment object created in setUp function.
+```python
+def test_contains_expected_data(self):  
+    data = self.serializer.data  
+    excluded_fields = ['created_at', 'updated_at']  
+    for key, value in data.items():  
+        if key not in excluded_fields:  
+            if key == 'profile':  
+                self.assertEqual(value['username'], self.profile.username.username)  
+            elif key == 'post':  
+                self.assertEqual(value, self.post.id)  
+            else:  
+                self.assertEqual(value, getattr(self.comment, key))
+```
+
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+I almost always used undockerized version and my local database while developing the endpoints for convenience. Other team members took care of dockerization, deployement etc. 
+### Challenges Faced During the Implementation and Corresponding Solutions
+Learning a new framework in a short amount of time was definitely a challenge for me. Also, anticipating what kind of data client-side would want from the endpoints was challenging at first. But after clarifying and communicating, it became much easier.
+
+## 2.6) Mustafa Ocak
+### Most Important Issues
+1. 
+2.
+3.
+### Most Important PRs
+1.
+2.
+3.
+### Wiki Documentation
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+### Descriptions of Unit Tests
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+### Challenges Faced During the Implementation and Corresponding Solutions
+
+## 2.7) Eren Pakelgil
+### Most Important Issues
+1. 
+2.
+3.
+### Most Important PRs
+1.
+2.
+3.
+### Wiki Documentation
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+### Descriptions of Unit Tests
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+### Challenges Faced During the Implementation and Corresponding Solutions
+
+## 2.8) Dağlar Eren Tekşen
+### Most Important Issues
+1. 
+2.
+3.
+### Most Important PRs
+1.
+2.
+3.
+### Wiki Documentation
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+### Descriptions of Unit Tests
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+### Challenges Faced During the Implementation and Corresponding Solutions
+
+## 2.9) Hanaa Zaqout
+### Most Important Issues
+1. 
+2.
+3.
+### Most Important PRs
+1.
+2.
+3.
+### Wiki Documentation
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+### Descriptions of Unit Tests
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+### Challenges Faced During the Implementation and Corresponding Solutions
+
+# 3. Honour Code Statements
+
+## Mert Cengiz
+
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Mert Cengiz, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
+
+## Oğuz Hekim
+
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Oğuz Hekim, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
