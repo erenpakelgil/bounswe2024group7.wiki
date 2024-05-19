@@ -54,7 +54,27 @@ OpenAPI 3 documentation is accessible [here](https://github.com/bounswe/bounswe2
 | Meeting 13 | [Meeting Notes - 13](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-Notes-%2313)| The priorities are determined. Remaining work is distributed among the members. |
 
 ## 1.4) Instructions for Building and Deploying the Application using Docker
+Our application contains three folders: artifact_backend, artifact_frontend and artifact_mobileApp. 
+### Build Locally
+To build and run the whole app locally, follow these steps in the project root folder:
 
+**Prerequisites**
+* Docker
+* docker-compose
+
+**Build the Docker Images**
+
+`docker-compose build --no-cache`
+
+**Run the Container**
+
+`docker-compose up`
+
+This will initialize the backend app in `localhost:8080`, the frontend app in `localhost:3000` and the mobile app in `localhost:8081`. Before building and starting the app, don't forget to create an .env file by filling the fields in .env.example accordingly.
+
+### Deployment
+* You can find the deployment steps for frontend app [here](https://github.com/bounswe/bounswe2024group7/blob/main/frontend/README.md)
+* You can find the deployment steps for backend app [here](https://github.com/bounswe/bounswe2024group7/blob/main/artifact_backend/README.md)
 ## 1.5) Information to Test The Application
 In addition to the users below, one is able to sign up and use the information when logging in the application also.
 ### Information 1
