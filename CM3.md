@@ -41,6 +41,8 @@ The link of the APK file for mobile application could be achieved via this link:
 OpenAPI 3 documentation is accessible [here](https://github.com/bounswe/bounswe2024group7/blob/main/artifact_api_doc.yaml) as a yaml file. You can view the documentation in a nice UI by opening the file in this [website](https://editor.swagger.io).
 
 ### 1.3.6 The Final SRS
+
+The final version of our SRS can be achieved via [here](https://github.com/bounswe/bounswe2024group7/wiki/Requirements)
 ### 1.3.7 The Final Design Diagrams
 * Class Diagrams: [Class Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram) 
 * Use-Case Diagrams: [Use-Case Diagrams](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf) 
