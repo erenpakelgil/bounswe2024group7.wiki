@@ -39,6 +39,14 @@ Requirements adressed after the First Customer Milestone may be found below. The
 
 ## 1.2 Deliverables
 ### 1.2.1 List and Status of the Deliverables
+| Deliverable | Progress |
+| :---: | :---: |
+| Milestone Review | Completed |
+| Individual Contributions | Completed |
+| [Pre-release of the Software](https://github.com/bounswe/bounswe2024group7/releases/tag/0.2.0-alpha) | Completed  |
+| [Responsivity Assignment Matrix](https://github.com/bounswe/bounswe2024group7/wiki/Responsivity-Assignment-Matrix-(RAM)) | Completed  |
+| [Meeting Notes](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-Notes) | Completed  |
+| [Lab Reports](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Notes) | Completed  |
 ### 1.2.2 UX Design
 ### 1.2.3 Description of the Standard Being Utilized
 ### 1.2.4 API Documentation
