@@ -45,7 +45,6 @@ Requirements adressed after the First Customer Milestone may be found below. The
 | Individual Contributions | Completed |
 | [Pre-release of the Software](https://github.com/bounswe/bounswe2024group7/releases/tag/0.2.0-alpha) | Completed  |
 | [Responsivity Assignment Matrix](https://github.com/bounswe/bounswe2024group7/wiki/Responsivity-Assignment-Matrix-(RAM)) | Completed  |
-| [Meeting Notes](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-Notes) | Completed  |
 | [Lab Reports](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Notes) | Completed  |
 ### 1.2.2 UX Design
 ### 1.2.3 Description of the Standard Being Utilized
@@ -68,6 +67,7 @@ Any meeting with the customers obviously helps the team realize the strengths an
 #### 1.5.1.1 Customer Reflections and Reactions
 #### 1.5.1.2 Customer Feedback
 ### 1.5.2 Evaluation of the Status of Deliverables
+Compared to the first milestone, we adhered more strictly to the requirement specifications and prioritized the functionalities that identified the characteristic of our application. We tried to increase the similarity of web frontend and mobile frontend especially in the UI aspect which was also expected by the teaching staff. We used more endpoints in frontend apps and avoid using mock components/pages as much as we can. We also updated our deployment by resolving some issues which accelerated the development process of our applications. Corresponding lab reports were prepared encapsulating the work done in the lab and scheduling & distribution of future work which helped us become more organized. Meetings were mostly held within each subgroup rather than the whole group itself therefore we didn't prepare separate meetings notes for these. The intercommunication between subgroups were mostly done in labs. 
 ### 1.5.3 Evaluation of Tools and Processes
 #### 1.5.3.1 Evaluation of Tools
 In the project, four different tools were used, and explained below.
