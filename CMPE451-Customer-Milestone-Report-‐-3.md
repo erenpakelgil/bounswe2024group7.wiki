@@ -1,0 +1,382 @@
+# Introduction
+This is the third customer milestone report of the Group 7 of bounswe2024. This group of CMPE451 Project Development in Software Engineering Course intends to build a software called Fitness Fact which brings people wishing to dive into the fitness world with professional trainers and dieticians. The contributed members of this project are: 
+- [Abdulsamet Alan](https://github.com/bounswe/bounswe2024group7/wiki/Abdulsamet-Alan)
+- [Asım Dağ](https://github.com/bounswe/bounswe2024group7/wiki/As%C4%B1m-Da%C4%9F)
+- [Deniz Bilge Akkoç](https://github.com/bounswe/bounswe2024group7/wiki/Deniz-Bilge-Akkoc)
+- [Eren Pakelgil](https://github.com/bounswe/bounswe2024group7/wiki/Eren-Pakelgil)
+- [Hanaa Zaqout](https://github.com/bounswe/bounswe2024group7/wiki/Hanaa-Zaqout)
+- [Mert Cengiz](https://github.com/bounswe/bounswe2024group7/wiki/Mert-Cengiz)
+- [Mustafa Ocak](https://github.com/bounswe/bounswe2024group7/wiki/Mustafa-Ocak)
+- [Oğuz Hekim](https://github.com/bounswe/bounswe2024group7/wiki/Oguz-Hekim)
+
+# 1. Group Milestone Report
+## 1.1 Executive Summary
+### 1.1.1 Summary of The Project Status
+### 1.1.2 Status of Deliverables
+| Deliverable | Progress | Link |
+| :---: | :---: | :---: | 
+| Communication Plan | Delivered and Completed | [Communication Plan](https://github.com/bounswe/bounswe2024group7/wiki/Communication-Plan) |
+| Project Plan | Delivered and Completed  | [Project Plan](https://github.com/bounswe/bounswe2024group7/wiki/Project-Plan) |
+| UML Diagrams | Delivered and Completed  | [UML Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/UML-Sequence-Diagrams) |
+| Requirements | Delivered and Completed  | [Requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements-of-the-New-Project) |
+| Mock-ups and Scenarios | Delivered and Completed  | [Scenarios with Mock-ups](https://github.com/bounswe/bounswe2024group7/wiki/Use-Case-Scenarios) |
+| Meeting Notes | Delivered and Completed  | [Meeting Notes](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-Notes) |
+| Lab Reports | Delivered and Completed  | [Lab Reports](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Notes) |
+| Milestone Report | Delivered and Completed  | [Milestone Report](https://github.com/bounswe/bounswe2024group7/wiki/CMPE451-Customer-Milestone-Report-%E2%80%90-3) |
+| Responsibility Assignment Matrix (RAM) | Delivered and Completed  | [RAM](https://github.com/bounswe/bounswe2024group7/wiki/Responsivity-Assignment-Matrix-(RAM)) |
+| User Stories | Delivered and Completed  | [User Stories](https://github.com/bounswe/bounswe2024group7/wiki/User-Stories) |
+| API Documentation | Delivered and Completed  | [API Documentation](https://github.com/bounswe/bounswe2024group7/wiki/API-Documentation) |
+### 1.1.3 Final Release Notes
+### 1.1.4 Changes Made or Planned Based on Previous Milestones
+### 1.1.5 Reflections Related to Final Milestone Demo and Lessons Learned 
+Any meeting with the customers obviously helps the team realize the strengths and weaknesses of both the team itself and the application developed by the feedback the customers give and the reflections and reactions they expressed. Their reflections, reactions, and lessons learned from the demo could be listed as:
+#### 1.1.5.1 Customer Reflections To The Fimal Milestone Demo
+Before the Final Milestone Demo, many formal and informal meetings were held with the Customer and their demands are listened and tried to be understood carefully. However, they were not satisfied with the implementation of what is inside the Customer's head; especially in the exercise completion mechanism. Furthermore, their expectations from the feed and exercise tracking mechanisms were completely different even demanding in such way. As a consequence, they were completely unsatisfied even though there were many implemented core functionalities and they were bug-free.
+#### 1.1.5.2 Lessons Learned From The Final Milestone Demo
+Customers do not interested in what is implemented, but instead, they demand more and more. It is essential to ask their demand to themselves again word-by-word in order to avoid miscommunication-related problems. In addition, customers will do their best to not present the application by asking too many questions, our team should be aware of this fact and take necessary actions in order to avoid customers to prevent the presentation. Besides that, unless an application is super-functioning, nobody will be satisfied from the products that we have developed.
+
+### 1.1.6 What Could Have Been Done Differently at the Beginning of The Project
+Obviously our choices throughout the semester has determined our progress and the quality of our final product. Although all of our members put their best effort throughout the semester, there were three essential points that determine the final product, which could be listed as:
+1. **Frequency of Meetings:** We have chosen to have only one meeting per week as we first though it is sufficient. In fact it was not a problem in requirement specification and design phases. On the other hand, in the implementation phase, more meetings were needed, and finding a suitable time slot for everyone was difficult as all members have filled their time with their other jobs.
+2. **More Meetings With The Customer:** One of the major problems that our team has encountered was the late demands of the customer. Customer demanded many features that was not mentioned in the [Software Requirements Specification (SRS)](https://github.com/bounswe/bounswe2024group7/wiki/Requirements-of-the-New-Project) as their thoughts were different from ours. The miscommunication was detected and solved too late, with a burden of extremely increased additional work to the team.
+3. **Determining the Subteams:** At the very beginning, our team was not strictly divided into three subteams, but instead, a more flexible approach was preferred, which is that every member should be able to perform what is necessary. Though this approach seems more efficient in theory, it did not work due to not only technical problems encountered especially in Android Studio and the prior knowledge of some group members, but also the return of increased learning curve which is impossible to handle within a short amount of time.
+
+## 1.2 Progress Based on Teamwork
+### 1.2.1 Status Of Requirements
+| Requirement Number | Progress| 
+| :---: | :---: |
+| 1.1.1.1.1 | In Progress | 
+| 1.1.1.1.2 | In Progress | 
+| 1.1.1.2 | Completed | 
+| 1.1.1.3 | Completed | 
+| 1.1.1.4 | Not Started | 
+| 1.1.2.1 | Completed | 
+| 1.1.2.2 | Completed | 
+| 1.1.3.1.1 | Completed |
+| 1.1.3.1.1.1 | Completed |
+| 1.1.3.1.1.2 | In Progress |
+| 1.1.3.1.1.3 | In Progress |
+| 1.1.3.1.2 | Completed |
+| 1.1.3.1.3 | Completed |
+| 1.1.3.2.1 | Completed |
+| 1.1.3.2.2 | Completed |
+| 1.1.3.2.3 | Completed |
+| 1.1.3.2.4 | Completed |
+| 1.1.3.3.1 | Completed |
+| 1.1.3.4.1 | Not Started |
+| 1.1.4 | Not Started |
+| 1.1.5.1 | Completed |
+| 1.1.5.2 | Not Started |
+| 1.1.5.3 | In Progress |
+| 1.1.5.4 | Not Started |
+| 1.1.5.5 | In Progress |
+| 1.1.5.6 | Completed |
+| 1.1.5.7 | Completed |
+| 1.1.6.1 | Completed |
+| 1.1.6.2 | Completed |
+| 1.1.6.3 | Completed |
+| 1.1.6.4 | Completed |
+| 1.1.6.5 | Not Started|
+| 1.1.7 | In Progress |
+| 1.1.8.1 | Completed |
+| 1.1.8.2 | Not Started |
+| 1.1.9.1 | Completed |
+| 1.1.9.2 | In Progress |
+| 1.1.9.3 | In Progress |
+| 1.2.1 | Completed |
+| 1.2.2.1.1 | In Progress |
+| 1.2.2.1.2 | In Progress |
+| 1.2.2.1.3 | Completed |
+| 1.2.2.2.1 | In Progress |
+| 1.2.3 | Completed |
+| 1.2.4.1 | Completed |
+| 1.2.4.2 | Completed |
+| 1.2.4.3 | In Progress |
+| 1.2.4.4 | Completed |
+| 2.1 | Completed |
+| 2.2 | Completed |
+| 2.3 | Not Started |
+| 2.4 | Completed |
+
+### 1.2.2 API Endpoints
+The updated API Documentation Wikipage can be accesed [here](https://github.com/bounswe/bounswe2024group7/wiki/API-Documentation). This page contains descriptions of each endpoint. For more detailed info such as request and responses, you can open [OpenAPI specification file](https://github.com/bounswe/bounswe2024group7/blob/main/backend/fitnessfact.yaml) in [Swagger Editor](https://editor.swagger.io).
+
+We also have a Postman Workspace to use the enpoints. You can use [this workspace](https://www.postman.com/science-cosmologist-43761281/group7-workspace/request/jjzd1p9/create-training-program) to send requests to the API. In order to make calls with Postman, first select the environment as `prod` in the top right corner. This will send the requests to our deployed API at `http://165.227.166.132:30002/`. 
+
+Follow these steps to test the API using Postman:
+
+#### 1. Register a User
+
+- Select `register` under the **Authentication** collection.
+- In the **Body** tab, you will see an example request body. Change the details here but keep the role as `TRAINEE`.
+- Send the request. 
+- **Response:** You will receive a token in the response. Save this token for authentication in further requests.
+
+#### 2. Join a Training Program
+
+- Select `join training program` under the **Training Program** collection.
+- Go to the **Header** tab and set the value of `x-session-token` to the token obtained from the `register` response.
+- Keep the URL as `{{base_url}}/api/training-programs/11/join`.
+- Send the request.
+- **Response:** You will receive a response object with tracking details, such as `completedAt` and `completionPercentage`.
+
+#### 3. Complete an Exercise
+
+- Select `complete exercise` under the **Training Program** collection.
+- Go to the **Header** tab and set the value of `x-session-token` to the token obtained from the `register` response.
+- Keep the URL as `{{base_url}}/api/training-programs/11/workout-exercises/26/complete`.
+- In the **Body** tab, you can enter the number of reps you did for each set. You can modify the values in the array or leave them as is.
+- Send the request.
+- **Response:** You will receive a similar response as the previous step, but some of the tracking elements, such as `completionPercentage` and `completedAt`, for the first exercise will be updated.
+
+#### 4. Get Exercise Progress
+
+- Select `get exercise progress` under the **Exercise** collection.
+- Go to the **Header** tab and set the value of `x-session-token` to the token obtained from the `register` response.
+- Keep the URL as `{{base_url}}/api/exercises/651/progress`.
+- Send the request.
+- **Response:** In the `progress` field of the response, you will see an array of `completedDate` and `completedCount` pairs. The `completedCount` should equal the sum of the reps you did in each set in the previous step.
+
+### 1.2.3 Links to The Code in the Project Repository For Each User Interface Design
+### 1.2.4 Screenshots of All Implemented Web and Mobile Interfaces
+
+You can access the screenshots of all implemented web and mobile interfaces [here](https://github.com/bounswe/bounswe2024group7/wiki/Screenshots-of-All-Implemented-Web-and-Mobile-Interfaces).
+### 1.2.5 The Work Completed Towards Applying W3C Standards
+### 1.2.6 Scenario Encompassing All Core Functionalities of The Project
+
+## 1.3 Individual Documentation
+### 1.3.1 Abdülsamet Alan - Group 7 - Frontend
+#### 1.3.1.1 Responsibilities
+#### 1.3.1.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+#### 1.3.1.3 Pull Requests
+#### 1.3.1.4 Unit Tests
+#### 1.3.1.5 Additional Information
+
+### 1.3.2 Asım Dağ - Group 7 - Backend
+#### 1.3.2.1 Responsibilities
+#### 1.3.2.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+#### 1.3.2.3 Pull Requests
+#### 1.3.2.4 Unit Tests
+#### 1.3.2.5 Additional Information
+
+### 1.3.3 Deniz Bilge Akkoç - Group 7 - Frontend
+#### 1.3.3.1 Responsibilities
+#### 1.3.3.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+#### 1.3.3.3 Pull Requests
+#### 1.3.3.4 Unit Tests
+#### 1.3.3.5 Additional Information
+
+### 1.3.4 Eren Pakelgil - Group 7 - Android
+#### 1.3.4.1 Responsibilities
+#### 1.3.4.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+#### 1.3.4.3 Pull Requests
+#### 1.3.4.4 Unit Tests
+#### 1.3.4.5 Additional Information
+
+### 1.3.5 Hanaa Zaqout - Group 7 - Frontend
+#### 1.3.5.1 Responsibilities
+#### 1.3.5.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+#### 1.3.5.3 Pull Requests
+#### 1.3.5.4 Unit Tests
+#### 1.3.5.5 Additional Information
+
+### 1.3.6 Mert Cengiz - Group 7 - Android
+#### 1.3.6.1 Responsibilities
+* Deciding on the Meetings Related to the Entire Group and Organizing Them
+* Dividing the Code-Related or Non-Code-Related Tasks Among Members If Necessary
+* Developing the Mobile Application of the Project
+#### 1.3.6.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+* Implemented new pages on the mobile application and connected to the backend with the endpoints.
+* Contributed to class and use-case diagrams and especially requirements.
+* As the Communicator, communicated with the Instructor or the Assistants if necessary.
+
+**Code-Related Significant Issues:**
+- [Issue#330](https://github.com/bounswe/bounswe2024group7/issues/330): Added program rating mechanism to the mobile application.
+- [Issue#324](https://github.com/bounswe/bounswe2024group7/issues/324): Updated the search mechanism to the mechanism used in the Web application.
+- [Issue#321](https://github.com/bounswe/bounswe2024group7/issues/321): Added feedback page to the mobile application.
+- [Issue#320](https://github.com/bounswe/bounswe2024group7/issues/320): Fixed the endpoints of the survey page as their endpoints had changed.
+- [Issue#294](https://github.com/bounswe/bounswe2024group7/issues/294): Updated the program creation mechanism in the mobile application.
+- [Issue#292](https://github.com/bounswe/bounswe2024group7/issues/292): Added progress graph for progress tracking mechanism.
+- [Issue#283](https://github.com/bounswe/bounswe2024group7/issues/283): Added a survey page to the mobile application.
+- [Issue#245](https://github.com/bounswe/bounswe2024group7/issues/245): Connected feed and profile to the backend.
+- [Issue#208](https://github.com/bounswe/bounswe2024group7/issues/208): Connected search, post and program creation endpoints.
+- [Issue#206](https://github.com/bounswe/bounswe2024group7/issues/206): Added mock data for the demonstration session.
+- [Issue#205](https://github.com/bounswe/bounswe2024group7/issues/205): Added unit tests in the mobile application.
+- [Issue#195](https://github.com/bounswe/bounswe2024group7/issues/195): Connected the mobile application to the server side for the first time.
+- [Issue#193](https://github.com/bounswe/bounswe2024group7/issues/193): Added search component to the mobile application.
+- [Issue#186](https://github.com/bounswe/bounswe2024group7/issues/186): Resembling the mobile application to the Web page.
+- [Issue#164](https://github.com/bounswe/bounswe2024group7/issues/164): Adding components (pages) to the mobile application.
+- [Issue#149](https://github.com/bounswe/bounswe2024group7/issues/149): Connecting Web frontend with the server side.
+- [Issue#147](https://github.com/bounswe/bounswe2024group7/issues/147): Ensuring the mobile application is running.
+- [Issue#136](https://github.com/bounswe/bounswe2024group7/issues/136): Initializing the mobile application with basic pages.
+
+**Managemant-Related Significant Issues:**
+- [Issue#185](https://github.com/bounswe/bounswe2024group7/issues/185): Contributed to the Fifth Lab Report.
+- [Issue#141](https://github.com/bounswe/bounswe2024group7/issues/141): Reviewing the class diagram.
+- [Issue#130](https://github.com/bounswe/bounswe2024group7/issues/130): Updating requirements with new features.
+- [Issue#129](https://github.com/bounswe/bounswe2024group7/issues/129): Initializing the requirements page with initial requirements.
+
+#### 1.3.6.3 Pull Requests
+  -  [PR#346](https://github.com/bounswe/bounswe2024group7/pull/346): Adding more unit tests.
+  -  [PR#328](https://github.com/bounswe/bounswe2024group7/pull/328): Creating and connecting the search page on the mobile application.
+  -  [PR#323](https://github.com/bounswe/bounswe2024group7/pull/323): Adding feedback mechanism and altering survey page in mobile application.
+  -  [PR#317](https://github.com/bounswe/bounswe2024group7/pull/317): Enabling post deletion and connecting progress.
+  -  [PR#296](https://github.com/bounswe/bounswe2024group7/pull/296): Training programs added to the mobile application.
+  -  [PR#293](https://github.com/bounswe/bounswe2024group7/pull/293): Progress graph added to the mobile application.
+  -  [PR#286](https://github.com/bounswe/bounswe2024group7/pull/286): Survey page added to the mobile application.
+  -  [PR#250](https://github.com/bounswe/bounswe2024group7/pull/250): Some bug fixes and updates were made.
+  -  [PR#247](https://github.com/bounswe/bounswe2024group7/pull/247): Connecting post creating feature to the server side.
+  -  [PR#209](https://github.com/bounswe/bounswe2024group7/pull/209): Unit Tests, Mock Diet Page, and Post, Program, Search Endpoints Added.
+  -  [PR#200](https://github.com/bounswe/bounswe2024group7/pull/200): Connecting login and register features to the server side.
+  -  [PR#194](https://github.com/bounswe/bounswe2024group7/pull/194): Adding the searching ability to the mobile application statically.
+  -  [PR#181](https://github.com/bounswe/bounswe2024group7/pull/181): Bug fixes and initial pages added in the mobile application.
+  -  [PR#151](https://github.com/bounswe/bounswe2024group7/pull/151): Creating the home page, login page, and register pages instead of a single static page.
+  -  [PR#139](https://github.com/bounswe/bounswe2024group7/pull/139): Creating the initial version of the mobile application.
+#### 1.3.6.4 Unit Tests
+| **Test Case**                             | **Description**                                                                                      | **Result**              | **Remarks**                                                                                               |
+|-------------------------------------------|------------------------------------------------------------------------------------------------------|-------------------------|----------------------------------------------------------------------------------------------------------|
+| **Render Home Page**  | Rendered the home page  | Passed  | The home page rendered correctly  |
+| **Render Login Page**  | Rendered the login page  | Passed | Rendered the login page correctly |
+| **Render Register Page**  | Rendered the register page | Passed | Rendered the register page correctly. |
+| **Render Search Page** | Rendered the search page | Passed | Rendered the search page correctly.  |
+| **Render Post Creation** | Rendered the post creation page | Passed | Rendered the post creation page correctly |
+| **Render Progam Creation** | Rendered the program creation page | Passed | Rendered the program cration page correctly. |
+| **Render Create Feedback Page** | Rendered the feedback creation page | Passed | Rendered the feedback creation page correctly. |
+| **Render Survey Page** | Rendered the survey page | Passed | Rendered the survey page correctly. |
+| **Log In** | Attempted to login with a `username` and `password` | Passed | Returned `200`, as expected for the response status. |
+| **Register**| Attempted to register with a `username`, `password`, valid `role` and `email`| Passed | Returned `201`, as expected for the response status. |
+| **Get Exercises**| Attempted to fetch all exercises available | Passed | Didn't returned `null`, as expected to obtain some data. |
+| **Create Feedback** | Attempted to create a feedback with a `program`, `body part`, `feedback text`, `week` and `exercise number` | Passed | Returned `201`, as expected for the status. |
+| **Make a Survey** | Attempted to make a survey with a valid `level` and `goals`| Passed | Returned `201`, as expected for the status. |
+| **Submit Progress in a Joined Program** | Attempted to submit progress with a `programId`, `exerciseId`, `newInputs` and a `token`| Passed | Returned `200`, as expected for the status. |
+| **Random Posts In Feed** | Attempted to fetch posts randomly | Passed | Didn't returned `null`, as expected to obtain some data. |
+
+
+### 1.3.7 Mustafa Ocak - Group 7 - Backend
+#### 1.3.7.1 Responsibilities
+#### 1.3.7.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+#### 1.3.7.3 Pull Requests
+#### 1.3.7.4 Unit Tests
+#### 1.3.7.5 Additional Information
+
+### 1.3.8 Oğuz Hekim - Group 7 - Backend
+#### 1.3.8.1 Responsibilities
+As a member of the backend team, I was responsible for managing the database, developing and documenting the API, and handling requests from the frontend teams by providing the necessary endpoints.
+
+#### 1.3.8.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+* Implemented new endpoints based on requirements and our discussions.
+* Contributed to requirements, prepared class diagram and created project plan. 
+* Prepared a Postman Collection for team to access endpoints more easily
+* Created OpenAPI documentation and created API Documentation wikipage. 
+
+**Code-Related Significant Issues:**
+- [Issue#378](https://github.com/bounswe/bounswe2024group7/issues/378): Implementing unit tests for exercise service.
+- [Issue#339](https://github.com/bounswe/bounswe2024group7/issues/339): Adding completion percentage to training program response.
+- [Issue#327](https://github.com/bounswe/bounswe2024group7/issues/327): Create new endpoints for Training Programs.
+- [Issue#301](https://github.com/bounswe/bounswe2024group7/issues/301): Adding last completed workout date to training program response.
+- [Issue#276](https://github.com/bounswe/bounswe2024group7/issues/276): Creating endpoint for exercise based progress over time.
+- [Issue#268](https://github.com/bounswe/bounswe2024group7/issues/268): Adding complete endpoint for exercise of a workout.
+- [Issue#261](https://github.com/bounswe/bounswe2024group7/issues/261): Change training program model and existing endpoints.
+- [Issue#226](https://github.com/bounswe/bounswe2024group7/issues/226): Unit tests for the authentication service.
+- [Issue#204](https://github.com/bounswe/bounswe2024group7/issues/204): Tracking mechanism for training programs.
+- [Issue#203](https://github.com/bounswe/bounswe2024group7/issues/203): Feature to share training programs in posts.
+- [Issue#190](https://github.com/bounswe/bounswe2024group7/issues/190): Pulling exercises with script to enter them to database and creating new exercise structure in the code.
+- [Issue#173](https://github.com/bounswe/bounswe2024group7/issues/173): Creating new to get training programs of a user.
+- [Issue#166](https://github.com/bounswe/bounswe2024group7/issues/166): Creating endpoint to return posts of a specific user.
+- [Issue#162](https://github.com/bounswe/bounswe2024group7/issues/162): Creating endpoint to get random posts (for milestone 1).
+- [Issue#153](https://github.com/bounswe/bounswe2024group7/issues/153): Creating user related endpoints (profile, follow/unfollow etc.).
+- [Issue#145](https://github.com/bounswe/bounswe2024group7/issues/145): Creating authorization endpoints.
+
+**Management-Related Significant Issues:**
+- [Issue#389](https://github.com/bounswe/bounswe2024group7/issues/389): Update API documentations and organize Postman Collection.
+- [Issue#252](https://github.com/bounswe/bounswe2024group7/issues/252): API documentation for the project.
+- [Issue#189](https://github.com/bounswe/bounswe2024group7/issues/189): User stories.
+- [Issue#182](https://github.com/bounswe/bounswe2024group7/issues/182): Creating project plan.
+- [Issue#141](https://github.com/bounswe/bounswe2024group7/issues/141): Creating class diagram.
+- [Issue#130](https://github.com/bounswe/bounswe2024group7/issues/130): Updating requirements.
+
+#### 1.3.8.3 Pull Requests
+  - [PR#379](https://github.com/bounswe/bounswe2024group7/pull/379): Implemented unit test for Exercise Service.
+  - [PR#362](https://github.com/bounswe/bounswe2024group7/pull/362): Changed muscle groups for feedback.
+  - [PR#340](https://github.com/bounswe/bounswe2024group7/pull/340): Adding completion percentage to training program response.
+  - [PR#329](https://github.com/bounswe/bounswe2024group7/pull/329): Creating new endpoints for training programs.
+  - [PR#302](https://github.com/bounswe/bounswe2024group7/pull/302): Adding last completed workout date to TrainingProgramWithTrackingResponse.
+  - [PR#277](https://github.com/bounswe/bounswe2024group7/pull/277): Creating endpoint for historical exercise based progress.
+  - [PR#273](https://github.com/bounswe/bounswe2024group7/pull/273): Creating complete exercise endpoint.
+  - [PR#272](https://github.com/bounswe/bounswe2024group7/pull/272): Add new tracking mechanisms to training programs.
+  - [PR#271](https://github.com/bounswe/bounswe2024group7/pull/271): Major changes to Training Program Model.
+  - [PR#228](https://github.com/bounswe/bounswe2024group7/pull/228): Refactoring training program endpoints to check ongoing programs. 
+  - [PR#227](https://github.com/bounswe/bounswe2024group7/pull/227): Unit tests for the authentication service.
+   - [PR#222](https://github.com/bounswe/bounswe2024group7/pull/222): Optional imageUrl field for Posts. 
+  - [PR#221](https://github.com/bounswe/bounswe2024group7/pull/221): Add response body to POST requests for training program endpoints. 
+  - [PR#207](https://github.com/bounswe/bounswe2024group7/pull/207): Feature to share training programs in posts.
+  - [PR#211](https://github.com/bounswe/bounswe2024group7/pull/211): Tracking mechanism for training programs.
+  - [PR#191](https://github.com/bounswe/bounswe2024group7/pull/191): New exercise structure.
+  -  [PR#174](https://github.com/bounswe/bounswe2024group7/pull/174): Create endpoint for getting training program for user.
+  -  [PR#172](https://github.com/bounswe/bounswe2024group7/pull/172): Added validation and authentication for creating and deleting programs.
+  -  [PR#169](https://github.com/bounswe/bounswe2024group7/pull/169): Return posts of specific user.
+  -  [PR#165](https://github.com/bounswe/bounswe2024group7/pull/165): Create endpoint to get random posts.
+  -  [PR#154](https://github.com/bounswe/bounswe2024group7/pull/154): Create user endpoints.
+  -  [PR#146](https://github.com/bounswe/bounswe2024group7/pull/146): Create authorization endpoints.
+#### 1.3.8.4 Unit Tests
+**Authentication Service Unit Tests ([Issue#226](https://github.com/bounswe/bounswe2024group7/issues/226))**
+
+| **Test Case**                             | **Description**                                                                                      | **Result**              | **Remarks**                                                                                               |
+|-------------------------------------------|------------------------------------------------------------------------------------------------------|-------------------------|----------------------------------------------------------------------------------------------------------|
+| **Register - Success**                    | Registered a user with a unique username and email.                                                  | Passed                 | User data was correctly saved, and a valid session token was returned.                                   |
+| **Register - Username Exists**            | Attempted to register with a username that already exists.                                           | Passed                 | Registration failed with an "Username already exists" error message, as expected.                        |
+| **Login - Success**                       | Logged in with valid credentials.                                                                    | Passed                 | Correct session token was generated and returned for the user.                                           |
+| **Login - Invalid Credentials**           | Logged in with incorrect credentials.                                                                | Passed                 | Login failed with an "Invalid credentials" error message, as expected.                                   |
+| **Logout - Success**                      | Logged out a user by invalidating the session token.                                                 | Passed                 | User's session token was correctly invalidated in the database.                                          |
+| **Get Authenticated User - Logged In**    | Retrieved details of the currently authenticated user with a valid session token.                    | Passed                 | User details (username, email, and role) were correctly returned.                                        |
+| **Get Authenticated User - Guest User**   | Attempted to retrieve details when no session token was provided.                                    | Passed                 | Returned `null`, indicating no authenticated user.                                                       |
+| **Get Authenticated User Internal - Valid Token** | Retrieved internal user details with a valid session token.                                           | Passed                 | The correct user object was retrieved and matched the session token.                                     |
+| **Get Authenticated User Internal - No Token**    | Attempted to retrieve internal user details without a session token.                                 | Passed                 | Returned `null`, as expected for unauthenticated users.                                                  |
+
+**Exercise Service Unit Tests ([Issue#378](https://github.com/bounswe/bounswe2024group7/issues/378))**
+
+| **Test Case**                                      | **Description**                                                                                  | **Result**              | **Remarks**                                                                                               |
+|----------------------------------------------------|--------------------------------------------------------------------------------------------------|-------------------------|----------------------------------------------------------------------------------------------------------|
+| **Get All Exercises - Success**                    | Retrieved all exercises from the repository.                                                     | Passed                 | List of exercises was returned, and the repository method was called once.                               |
+| **Get Exercise - Valid ID**                        | Retrieved an exercise by a valid ID.                                                              | Passed                 | The exercise with the given ID was found and returned.                                                   |
+| **Get Exercise - Invalid ID**                      | Attempted to retrieve an exercise with an invalid ID.                                             | Passed                 | An `EntityNotFoundException` was thrown with the appropriate message.                                     |
+| **Get User Exercise Progress - Success**           | Retrieved exercise progress for a user with valid data.                                           | Passed                 | The progress response correctly displayed the exercise and progress data.                                 |
+| **Get User Exercise Progress - Exercise Not Found**| Attempted to retrieve progress for an exercise that does not exist.                              | Passed                 | An `EntityNotFoundException` was thrown when the exercise was not found.                                  |
+| **Get User Exercise Progress - No Tracking Data**  | Retrieved exercise progress when no tracking data exists for the user.                           | Passed                 | The progress response returned an empty progress list as expected.                                        |
+
+----
+
+# 2. Project Artifacts
+## 2.1 User Manual
+## 2.2 System Manual
+## 2.3 Other Artifacts
+1. **[Software Requirements Specification (SRS)](https://github.com/bounswe/bounswe2024group7/wiki/Requirements-of-the-New-Project)**
+2. **[Use-Case Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Use-Case-Diagram)**
+2. **[Class Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram)**
+3. **[UML Sequence Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/UML-Sequence-Diagrams)**
+3. **[User Scenarios and Mock-ups](https://github.com/bounswe/bounswe2024group7/wiki/Use-Case-Scenarios)**
+4. **[The Project Plan](https://github.com/bounswe/bounswe2024group7/wiki/Project-Plan)**
+5. **Unit Tests**
+
+# 3. Software Package
+The deployed pre-release including the related `.apk` file is [available](https://github.com/bounswe/bounswe2024group7/releases/tag/customer-presentation-3) on GitHub.
+<details>
+<summary>
+Web Frontend Deploy Link
+</summary>
+
+http://165.227.166.132:30001/
+</details>
+<details>
+<summary>
+Backend Deploy Link
+</summary>
+
+http://165.227.166.132:30002/
+</details>
+<details>
+<summary>
+Apk Drive Link
+</summary>
+https://drive.google.com/file/d/1C-YGDgR_8HFFwCerrPJ3Lkl5kQrZ8MvG/view?usp=sharing
+</details>
